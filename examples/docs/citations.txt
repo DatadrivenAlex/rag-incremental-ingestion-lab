@@ -1,0 +1,3 @@
+A retrieval result should keep its source document identifier and source URI so the answer layer can cite the document that supplied the passage.
+
+When a source is removed from a complete snapshot, remove its stale chunks as well. Leaving old chunks behind can make a RAG system answer from deleted or superseded content.

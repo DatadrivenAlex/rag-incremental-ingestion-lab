@@ -1,0 +1,3 @@
+Reliable RAG begins with reliable ingestion. Keep a stable source identifier, hash the content, and update only when the content changes.
+
+For an update, replace the old chunk set and write the new document version in one transaction. If processing fails before commit, readers should see the previous complete version rather than a partial mixture.
